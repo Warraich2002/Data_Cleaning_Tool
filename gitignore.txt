@@ -1,0 +1,17 @@
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+
+# Ignore output files (reports or generated data)
+cleaned_data.xlsx
+summary_report.xlsx
+sales_report_styled.xlsx
+
+# Ignore CSVs generated during testing
+*.csv
+
+# Allow sample input files
+# (Remove the line below if you want to ignore all Excel files)
+# *.xlsx
